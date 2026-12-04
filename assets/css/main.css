@@ -1339,3 +1339,190 @@ section,
 .starter-section {
 	/* Add your styles here */
 }
+
+/*--------------------------------------------------------------
+# Hero Section — sober redesign
+--------------------------------------------------------------*/
+.hero {
+	min-height: auto;
+	padding: 72px 0 52px;
+	background:
+		radial-gradient(circle at 18% 18%, color-mix(in srgb, var(--accent-color), transparent 78%), transparent 55%),
+		radial-gradient(circle at 82% 0%, color-mix(in srgb, var(--accent-color), transparent 88%), transparent 50%),
+		var(--background-color);
+	overflow: hidden;
+}
+
+.hero:before {
+	background-image:
+		linear-gradient(color-mix(in srgb, var(--default-color), transparent 94%) 1px, transparent 1px),
+		linear-gradient(90deg, color-mix(in srgb, var(--default-color), transparent 94%) 1px, transparent 1px);
+	background-size: 48px 48px;
+	-webkit-mask-image: radial-gradient(circle at center, black, transparent 75%);
+	mask-image: radial-gradient(circle at center, black, transparent 75%);
+	z-index: 1;
+	pointer-events: none;
+}
+
+.hero .container {
+	z-index: 3;
+	text-align: center;
+	max-width: 860px;
+}
+
+.hero-eyebrow {
+	display: inline-block;
+	padding: 6px 14px;
+	margin-bottom: 14px;
+	font-size: 13px;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--accent-color);
+	background: color-mix(in srgb, var(--accent-color), transparent 88%);
+	border: 1px solid color-mix(in srgb, var(--accent-color), transparent 70%);
+	border-radius: 999px;
+}
+
+.hero h2 {
+	font-size: 46px;
+	font-weight: 700;
+	line-height: 1.1;
+	letter-spacing: -0.02em;
+	background: linear-gradient(100deg, var(--heading-color) 30%, var(--accent-color));
+	-webkit-background-clip: text;
+	background-clip: text;
+	-webkit-text-fill-color: transparent;
+}
+
+.hero-subtitle {
+	margin: 12px 0 0 0;
+	font-size: 20px;
+	font-weight: 500;
+}
+
+.hero .typed {
+	color: var(--accent-color);
+	border-bottom: none;
+}
+
+.hero .typed-cursor {
+	border-bottom: none;
+}
+
+.hero-lead {
+	margin: 14px auto 0;
+	max-width: 600px;
+	font-size: 16px;
+	line-height: 1.7;
+	color: color-mix(in srgb, var(--default-color), transparent 18%);
+}
+
+.hero-actions {
+	display: flex;
+	gap: 12px;
+	justify-content: center;
+	flex-wrap: wrap;
+	margin-top: 24px;
+}
+
+.hero-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 12px 24px;
+	border-radius: 10px;
+	font-size: 15px;
+	font-weight: 600;
+	transition: 0.25s ease;
+}
+
+.hero-btn-primary {
+	background: var(--accent-color);
+	color: var(--contrast-color);
+	box-shadow: 0 10px 24px color-mix(in srgb, var(--accent-color), transparent 62%);
+}
+
+.hero-btn-primary:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 14px 30px color-mix(in srgb, var(--accent-color), transparent 52%);
+}
+
+.hero-btn-ghost {
+	background: var(--surface-color);
+	color: var(--heading-color);
+	border: 1px solid color-mix(in srgb, var(--default-color), transparent 78%);
+}
+
+.hero-btn-ghost:hover {
+	border-color: var(--accent-color);
+	color: var(--accent-color);
+}
+
+@media (max-width: 768px) {
+	.hero {
+		min-height: auto;
+		padding: 88px 0 48px;
+	}
+
+	.hero h2 {
+		font-size: 30px;
+	}
+
+	.hero-subtitle {
+		font-size: 18px;
+	}
+
+	.hero-lead {
+		font-size: 14px;
+	}
+}
+
+/*--------------------------------------------------------------
+# Services Section — even cards
+--------------------------------------------------------------*/
+.services .service-item {
+	height: 100%;
+}
+
+.services .service-item .description {
+	display: -webkit-box;
+	-webkit-line-clamp: 4;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+	min-height: calc(4 * 24px);
+}
+
+/*--------------------------------------------------------------
+# Contact Section — spacing between the message and social links
+--------------------------------------------------------------*/
+.contact .personal-message h3 {
+	font-size: 22px;
+	font-weight: 700;
+	margin-bottom: 10px;
+}
+
+.contact .personal-message p {
+	margin-bottom: 0;
+}
+
+.contact .social-media {
+	margin-top: 28px;
+}
+
+.contact .social-media a {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-size: 14px;
+	color: var(--default-color);
+	transition: 0.25s ease;
+}
+
+.contact .social-media a i {
+	font-size: 18px;
+}
+
+.contact .social-media a:hover {
+	color: var(--accent-color);
+}

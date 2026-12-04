@@ -188,19 +188,35 @@
 
   /**
    * Correct scrolling position upon page load for URLs containing hash links.
+   * Also prevents the browser from restoring a previous scroll position on reload.
    */
+  if ('scrollRestoration' in history) {
+    history.scrollRestoration = 'manual';
+  }
+
+  function getHashTarget() {
+    if (!window.location.hash) return null;
+    try {
+      return document.querySelector(window.location.hash);
+    } catch (error) {
+      return null;
+    }
+  }
+
   window.addEventListener('load', function(e) {
-    if (window.location.hash) {
-      if (document.querySelector(window.location.hash)) {
-        setTimeout(() => {
-          let section = document.querySelector(window.location.hash);
-          let scrollMarginTop = getComputedStyle(section).scrollMarginTop;
-          window.scrollTo({
-            top: section.offsetTop - parseInt(scrollMarginTop),
-            behavior: 'smooth'
-          });
-        }, 100);
-      }
+    const target = getHashTarget();
+    if (target) {
+      setTimeout(() => {
+        let scrollMarginTop = getComputedStyle(target).scrollMarginTop;
+        window.scrollTo({
+          top: target.offsetTop - parseInt(scrollMarginTop),
+          behavior: 'auto'
+        });
+        // Drop the hash after the initial jump so reloading starts at the top.
+        history.replaceState(null, '', window.location.pathname + window.location.search);
+      }, 100);
+    } else {
+      window.scrollTo(0, 0);
     }
   });
 

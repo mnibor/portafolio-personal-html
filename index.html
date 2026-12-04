@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Index - iPortfolio Bootstrap Template</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+  <title>Marcelo A. Robin | Desarrollador Fullstack &amp; Mobile</title>
+  <meta content="Portafolio de Marcelo A. Robin, desarrollador fullstack y mobile. Proyectos web y aplicaciones Flutter." name="description">
+  <meta content="desarrollador fullstack, frontend, React, Next.js, Django, Flutter, portfolio" name="keywords">
+  <meta name="theme-color" content="#0b1120">
 
   <!-- Favicons -->
   <link href="assets/img/favicon.ico" rel="icon">
@@ -50,7 +51,7 @@
     <nav id="navmenu" class="navmenu">
       <ul>
         <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i>Inicio</a></li>
-        <li><a href="#Sobre mí"><i class="bi bi-person navicon"></i> Sobre mí</a></li>
+        <li><a href="#about"><i class="bi bi-person navicon"></i> Sobre mí</a></li>
         <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Currículum</a></li>
         <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Portafolio</a></li>
         <li><a href="#services"><i class="bi bi-hdd-stack navicon"></i> Servicios</a></li>
@@ -65,17 +66,21 @@
     <!-- Hero Section -->
     <section id="hero" class="hero section dark-background">
 
-      <img src="assets/img/hero-bg.webp" alt="" data-aos="fade-in" class="">
-
       <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <span class="hero-eyebrow">Desarrollador Fullstack &amp; Mobile</span>
         <h2>Marcelo A. Robin</h2>
-        <p>Soy <span class="typed" data-typed-items="Desarrollador Fullstack, Desarrollador Frontend, Especialista en React y Django, Apasionado por la Innovación, Creador de Soluciones Digitales">Desarrollador Fullstack</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
+        <p class="hero-subtitle">Soy <span class="typed" data-typed-items="Desarrollador Fullstack, Desarrollador Frontend, Especialista en React y Django, Apasionado por la Innovación, Creador de Soluciones Digitales">Desarrollador Fullstack</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
+        <p class="hero-lead">Transformo ideas en productos digitales rápidos, accesibles y escalables, combinando frontend, backend y aplicaciones móviles.</p>
+        <div class="hero-actions">
+          <a href="#portfolio" class="hero-btn hero-btn-primary">Ver proyectos <i class="bi bi-arrow-right"></i></a>
+          <a href="#contact" class="hero-btn hero-btn-ghost">Contactame</a>
+        </div>
       </div>
 
     </section><!-- /Hero Section -->
 
     <!-- Sobre mí Section -->
-    <section id="Sobre mí" class="Sobre mí section">
+    <section id="about" class="about section">
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
@@ -87,7 +92,7 @@
         <h5>🛠️ Habilidades Destacadas</h5>
         <ul>
           <li><strong>Frontend:</strong> JavaScript, TypeScript, NextJS, VueJS, Svelte, React, Django, Laravel, Tailwind CSS, Bootstrap</li>
-          <li><strong>Mobile:</strong> ReactNative</li>
+          <li><strong>Mobile:</strong> ReactNative, Flutter</li>
           <li><strong>Backend:</strong> Node.js, ExpressJS, FastAPI, Django REST Framework</li>
           <li><strong>Gestión de Proyectos:</strong> Metodologías Ágiles, Scrum</li>
         </ul>
@@ -217,6 +222,13 @@
             </div><!-- End Skills Item -->
 
             <div class="progress">
+              <span class="skill"><span>Flutter</span> <i class="val">60%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
               <span class="skill"><span>PHP</span> <i class="val">75%</i></span>
               <div class="progress-bar-wrap">
                 <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
@@ -334,10 +346,24 @@
               <h5>Jun 2026 - Actualidad</h5>
               <p><em>Plataforma de control de choferes de plataformas</em></p>
               <ul>
-                <li>Svelte + FastAPI para un producto integral.</li>
-                <li>Gestión de gastos, rutas, mantenimiento y membresías.</li>
+                <li>Desarrollo de la aplicación móvil y del panel de gestión de gastos, rutas, mantenimiento y membresías.</li>
+                <li>Integración con Svelte y FastAPI para un producto integral.</li>
               </ul>
-              <span><small><em>Svelte · FastAPI · UX/UI · Seguridad</em></small></span>
+              <strong>Habilidades desarrolladas:</strong>
+              <span><small><em>Svelte · FastAPI · Flutter · UX/UI · Seguridad</em></small></span>
+            </div><!-- End Resume Item -->
+
+            <div class="resume-item resume-item-card">
+              <h4>Desarrollador de Wao-Wao Petshop</h4>
+              <h5>Ene 2026 - Actualidad</h5>
+              <p><em>Marketplace para Tienda de Mascotas</em></p>
+              <ul>
+                <li>Desarrollo integral utilizando Svelte para el frontend y Django para el backend.</li>
+                <li>Implementación de un sistema de marketplace con centro de pedidos automatizado.</li>
+                <li>Diseño de un sistema de códigos de retiro únicos para la seguridad en la entrega de mercadería.</li>
+              </ul>
+              <strong>Habilidades desarrolladas:</strong>
+              <span><small><em>Svelte - Django - Marketplace - Gestión de Pedidos - Seguridad - UX/UI</em></small></span>
             </div><!-- End Resume Item -->
 
             <div class="resume-item resume-item-card">
@@ -345,44 +371,91 @@
               <h5>Ago 2025 - Actualidad</h5>
               <p><em>Proyecto Personal</em></p>
               <ul>
-                <li>Frontend, backend y app móvil Android.</li>
-                <li>Gestión de mascotas y servicios relacionados.</li>
+                <li>Desarrollo del frontend y backend de la aplicación.</li>
+                <li>Desarrollo de aplicación móvil para Android.</li>
+                <li>Implementación de funcionalidades para la gestión de mascotas y servicios relacionados.</li>
               </ul>
-              <span><small><em>React · Django · Mobile · Producto</em></small></span>
+              <strong>Habilidades desarrolladas:</strong>
+              <span><small><em>Habilidades blandas - Metodologías Ágiles - Comunicación interpersonal - Resolución de problemas - Trabajo en equipo - Liderazgo técnico - Autogestión - Adaptabilidad - Documentación técnica - Mejora continua</em></small></span>
             </div><!-- End Resume Item -->
 
             <div class="resume-item resume-item-card">
-              <h4>Desarrollador Backend en Bolivia</h4>
+              <h4>Desarrollador de WayCalc</h4>
+              <h5>Nov 2025 - Dic 2025</h5>
+              <p><em>EN REMOTO</em></p>
+              <ul>
+                <li>Desarrollo de herramienta para calcular rutas con múltiples waypoints.</li>
+                <li>Implementación de interfaces interactivas para la visualización de rutas en mapas.</li>
+                <li>Optimización de algoritmos para el cálculo eficiente de trayectos.</li>
+              </ul>
+              <strong>Habilidades desarrolladas:</strong>
+              <span><small><em>Habilidades blandas - Metodologías Ágiles - Comunicación interpersonal - Resolución de problemas - Trabajo en equipo - Liderazgo técnico - Autogestión - Adaptabilidad - Documentación técnica - Mejora continua</em></small></span>
+            </div><!-- End Resume Item -->
+
+            <div class="resume-item resume-item-card">
+              <h4>Desarrollador Backend de Proyecto en Bolivia</h4>
               <h5>Ene 2025 - Ene 2026</h5>
-              <p><em>Proyecto remoto</em></p>
+              <p><em>EN REMOTO</em></p>
               <ul>
-                <li>API REST para clínica privada y módulos de pacientes.</li>
-                <li>Autenticación, roles, Docker y despliegue VPS.</li>
+                <li>Diseño y desarrollo de un backend completo para la administración de una Clínica Privada en Cochabamba, Bolivia.</li>
+                <li>Implementación de una API RESTful para la gestión integral de pacientes: hospitalizaciones, citas médicas, estudios clínicos, consultas médicas, recetas electrónicas, facturación, contabilidad, recursos humanos, login y registro, y gestión de usuarios.</li>
+                <li>Integración de mecanismos de autenticación y autorización con control de roles y permisos.</li>
+                <li>Optimización de consultas y diseño de base de datos relacional para asegurar escalabilidad y eficiencia en el manejo de grandes volúmenes de información.</li>
+                <li>Implementación de pruebas automatizadas (unitarias y de integración) para garantizar la calidad y estabilidad del sistema.</li>
+                <li>Dockerización completa del backend y despliegue en contenedores sobre un servidor VPS.</li>
+                <li>Adaptación y dockerización del frontend para un entorno de despliegue unificado.</li>
+                <li>Configuración de un servidor VPS con Nginx para balanceo de carga, seguridad y gestión de certificados SSL.</li>
+                <li>Colaboración activa con el equipo en un entorno ágil (Scrum/Kanban) aplicando buenas prácticas de comunicación y planificación.</li>
+                <li>Documentación técnica del sistema para facilitar su mantenimiento y escalabilidad futura.</li>
               </ul>
-              <span><small><em>FastAPI · PostgreSQL · DevOps · Seguridad</em></small></span>
+              <strong>Habilidades desarrolladas:</strong>
+              <span><small><em>Habilidades blandas - Metodologías Ágiles - Comunicación interpersonal - Resolución de problemas - Trabajo en equipo - Liderazgo técnico - Autogestión - Adaptabilidad - Documentación técnica - Mejora continua</em></small></span>
             </div><!-- End Resume Item -->
 
             <div class="resume-item resume-item-card">
-              <h4>Teaching Assistant Henry</h4>
+              <h4>Teaching Assistant Henry Bootcamp</h4>
               <h5>Ago 2024 - Presente</h5>
-              <p><em>Bootcamp remoto</em></p>
+              <p><em>EN REMOTO</em></p>
               <ul>
-                <li>Acompañamiento a estudiantes y resolución de ejercicios.</li>
-                <li>Mentoría, pair programming y mejora de procesos.</li>
+                <li>Coordinar el grupo de estudiantes con el objetivo de lograr su adaptación al programa</li>
+                <li>Orientar a los estudiantes en los primeros pasos de la cursada y resolver sus inquietudes</li>
+                <li>Asistir y acompañar en la resolución de ejercicios y promover la colaboración Grupal (Pair Programming)</li>
+                <li>Proponer ideas para la mejora de los procesos del Bootcamp</li>
+                <li>Promover la cohesión grupal y generar una comunidad colaborativa de estudiantes</li>
               </ul>
-              <span><small><em>Mentoría · Comunicación · Agile</em></small></span>
-            </div><!-- Edn Resume Item -->
+              <strong>Habilidades desarrolladas:</strong>
+              <span><small><em>Habilidades blandas - Metodologías Ágiles - Comunicación interpersonal - Resolución de problemas - Trabajo en equipo - Comunicación</em></small></span>
+            </div><!-- End Resume Item -->
 
             <div class="resume-item resume-item-card">
               <h4>Desarrollador Fullstack Freelance</h4>
               <h5>Dic 2020 - Presente</h5>
-              <p><em>Proyectos remotos</em></p>
+              <p><em>EN REMOTO</em></p>
               <ul>
-                <li>Desarrollo de sitios web y tiendas online.</li>
-                <li>Asesoría técnica y mejoras de negocio.</li>
+                <li>Desarrollo y mantenimiento de sitios web estáticos con HTML, CSS y JavaScript</li>
+                <li>Implementación de sistemas de pedidos online para diversos negocios, incrementando sus ganancias en un 60% durante la pandemia</li>
+                <li>Asesoramiento a clientes sobre el diseño más adecuado para sus sitios web y aplicaciones</li>
+                <li>Elaboré más de tres propuestas de diseño al mes para clientes potenciales</li>
               </ul>
-              <span><small><em>Django · Laravel · MySQL · Bootstrap</em></small></span>
-            </div><!-- Edn Resume Item -->
+              <strong>Habilidades desarrolladas:</strong>
+              <span><small><em>Django - Laravel - PostgreSQL - MySQL - Javascript - HTML - CSS - Bootstrap</em></small></span>
+            </div><!-- End Resume Item -->
+
+            <div class="resume-item resume-item-card">
+              <h4>Desarrollador de Software Dai Ichi Circuitos SA</h4>
+              <h5>Jul 2008 - Dic 2020</h5>
+              <p><em>PRESENCIAL - Buenos Aires, Argentina</em></p>
+              <ul>
+                <li>Desarrollé software contable a medida que mejoró significativamente la eficiencia de la facturación y el control contable</li>
+                <li>En el área de producción, me responsabilicé de la corrección de errores críticos en el software existente, a la vez que mejoré la interfaz para visualizar datos clave del proceso productivo, optimizando su rendimiento y usabilidad</li>
+                <li>Desarrollé una aplicación para la gestión de stock de componentes electrónicos, lo que permitió un control de inventario un 20% más eficiente</li>
+                <li>Automaticé el manejo del corte de circuitos impresos mediante CNC, reduciendo el tiempo de operación en un 15% y mejorando la precisión al simplificar procesos manuales</li>
+                <li>Diseñé una aplicación para programar el ensamblado en máquinas de inserción de componentes, agilizando los tiempos de ensamblaje en un 10%</li>
+                <li>Diseñé la implementación de una Intranet para la empresa, desarrollada en Laravel pero no superó la etapa beta</li>
+              </ul>
+              <strong>Habilidades desarrolladas:</strong>
+              <span><small><em>Visual Basic 6 - Visual Basic .NET - PostgreSQL - SQL Server - Laravel - CAD-CAM</em></small></span>
+            </div><!-- End Resume Item -->
 
           </div>
 
@@ -500,6 +573,62 @@
                       Este script configura un proyecto ViteReact con Prettier, ESLint y TypeScript, instalando dependencias necesarias, creando archivos de configuración y añadiendo un script de formato en el package.json." data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
                   <a href="portfolio-details.html" title="prettierForViteReact:
                       Este script configura un proyecto ViteReact con Prettier, ESLint y TypeScript, instalando dependencias necesarias, creando archivos de configuración y añadiendo un script de formato en el package.json." class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/maquinasconhistoria.png" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Máquinas con Historia</h4>
+                  <p>Sitio para descubrir y compartir la historia de máquinas y vehículos clásicos</p>
+                  <a href="assets/img/portfolio/maquinasconhistoria.png" title="Máquinas con Historia: Sitio para descubrir y compartir la historia de máquinas y vehículos clásicos" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="https://maquinasconhistoria.com.ar/" title="Máquinas con Historia" class="details-link" target="_blank"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/cuadra-finanzas.png" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Cuadra Finanzas</h4>
+                  <p>Aplicación para contabilidad personal (Flutter)</p>
+                  <a href="assets/img/portfolio/cuadra-finanzas.png" title="Cuadra Finanzas: Aplicación para contabilidad personal, desarrollada con Flutter" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/onememoria.png" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>OneMemorIA</h4>
+                  <p>Memoria persistente para una IA conversacional (Flutter)</p>
+                  <a href="assets/img/portfolio/onememoria.png" title="OneMemorIA: Memoria persistente para una IA conversacional, desarrollada con Flutter" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/trackergps.png" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>TrackerGPS</h4>
+                  <p>Aplicación para registrar la velocidad actual del vehículo y el conteo de km recorridos (Flutter)</p>
+                  <a href="assets/img/portfolio/trackergps.png" title="TrackerGPS: Aplicación para registrar la velocidad actual del vehículo y el conteo de km recorridos, desarrollada con Flutter" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/cruza.png" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Cruza</h4>
+                  <p>Juego de crucigramas (Flutter)</p>
+                  <a href="assets/img/portfolio/cruza.png" title="Cruza: Juego de crucigramas, desarrollado con Flutter" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
                 </div>
               </div>
             </div><!-- End Portfolio Item -->
@@ -636,7 +765,7 @@
 
     <div class="container">
       <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">iPortfolio</strong> <span>Todos los derechos reservados</span></p>
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Marcelo A. Robin</strong> <span>Todos los derechos reservados</span></p>
       </div>
       <div class="credits">
         Diseñado por <strong>BootstrapMade</strong>
